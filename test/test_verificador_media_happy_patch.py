@@ -1,4 +1,5 @@
 import pytest
+
 from escola import verificador_media
     
 def test_verificar_aprovado():
@@ -10,4 +11,3 @@ def test_verificar_reprovado():
 def test_verificar_recuperacao():
     assert verificador_media(6) == "Recuperação"
 
-    
